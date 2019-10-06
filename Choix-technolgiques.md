@@ -32,3 +32,13 @@ Egalement développé et supporté par Google, Firebase est une base de données
 * Support complet pour le mode hors ligne
 * Un ensemble de règles de sécurité compréhensif
 * Un outil de parcours de données facile d'utilisation
+
+Firebase prévoit un compte gratuit, permettant largement de développer l'application sans payer. Pour la phase de mise en production de l'application, il faut cependant prévoir un budget d'environ 25$/mois.
+
+## Traitements de données/API Lib utilisées
+
+Nous allons mettre en place une API REST, qui nous semble plus simple pour effectuer des requêtes, puisque nous n'aurons pas à gérer la récupération d'un contrat SOAP et les règles plus strictes qu'une API SOAP implique. Une API REST nous permettra également d'utiliser le cache et nous fournira des réponses sous des formats tels que JSON qui seront par la suite, facilement exploitables.
+
+## Optionnel
+
+Pour notre stack technologique embarquée, nous allons utilisé BLE aux normes GATT pour exposer un service Bluetooth et un protocole SSI.
