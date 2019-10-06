@@ -65,6 +65,8 @@ Note : Dans le cadre d'un prototype et dans l'optique de simplement montrer que 
 
 ## Planning
 
+Les sprints représentent une période de temps d'une semaine.
+
 Sprint 0 : (current)
 - Mise en place de l'environnement technologie. 
 - Définition claire de notre sujet (livrée ici). 
