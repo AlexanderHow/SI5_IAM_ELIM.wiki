@@ -48,4 +48,5 @@ Ainsi les mesures effectuées lors de cette visite ont permis de mieux classifie
 ## Autres pages
 
 * [Architecture Logicielle](https://github.com/AlexanderHow/SI5_IAM_ELIM/wiki/Architecture-Logicielle)
-* 
+* [Choix technologiques](https://github.com/AlexanderHow/SI5_IAM_ELIM/wiki/Choix-technolgiques)
+* [Conduite de projet](https://github.com/AlexanderHow/SI5_IAM_ELIM/wiki/Conduite-de-projet)
