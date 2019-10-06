@@ -45,3 +45,7 @@ Ensuite Quentin désire mesurer la tension d'Olivia, pour ce faire, il connecte 
 
 Ainsi les mesures effectuées lors de cette visite ont permis de mieux classifier le dossier d'Olivia et de constater que son état n'était pas aussi grave qu'initialement annoncé.
 
+## Autres pages
+
+* [Architecture Logicielle](https://github.com/AlexanderHow/SI5_IAM_ELIM/wiki/Architecture-Logicielle)
+* 
