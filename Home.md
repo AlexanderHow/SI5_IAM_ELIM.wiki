@@ -45,27 +45,3 @@ Ensuite Quentin désire mesurer la tension d'Olivia, pour ce faire, il connecte 
 
 Ainsi les mesures effectuées lors de cette visite ont permis de mieux classifier le dossier d'Olivia et de constater que son état n'était pas aussi grave qu'initialement annoncé.
 
-
-## Liste Capteurs
-
-Smartphone :
- - Accéléromètre
- - Gyroscope
- - Podomètre
- - Capteur de proximité
- - Caméra
- - Compléments aux capteurs : écran, haut-parleurs
-
-Extension embarquée :
-  - Microcontrôleur type Genuino101
-  - Capteur quelconque que nous avons déjà à Polytech (exemple : touch sensor, capteur de pression ...)
-  
-Note : Dans le cadre d'un prototype et dans l'optique de simplement montrer que notre stack technologique permet de s'adapter à et d'utiliser un système embarqué quelconque de mesures médicales, cela sera suffisant.
-
-## Architecture
-
-![Architecture](https://github.com/AlexanderHow/SI5_IAM_ELIM/blob/master/docs/arcitecture.jpg)
-
-## Mock ups
-
-![Mock ups]()
