@@ -1,5 +1,5 @@
 ## Introduction
-### BLX 200 "Élémentaire mon cher docteur"
+### BLX 2000 "Élémentaire mon cher docteur"
 Ce projet sera réalisé dans le cadre du cours de terminaux mobiles (ELIM) de la majeur IAM. Il consistera à intégrer un terminal mobile dans un contexte embarqué. Ainsi des communications entre capteurs, composants embarqués et avec des services web seront démontrées.
 
 
