@@ -7,10 +7,10 @@ Sprint 0 :
 - Définition claire de notre sujet (livrée ici). 
 - Renseignement et documentation.
 - Planification.
-- IHM.
+- IHM
+- Serveur pour le dossier patient
 
 Sprint 1 :
-- Serveur pour le dossier patient.
 - Intégration d'une première version du clustering
 - Liaison du serveur à l'application mobile
 - Utilisation d'un capteur du téléphone pour effectuer une mesure.
